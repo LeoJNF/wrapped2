@@ -1,0 +1,51 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/health",
+        "run": {
+          "serviceId": "love-wrapped-payments",
+          "region": "southamerica-east1"
+        }
+      },
+      {
+        "source": "/criar-pagamento",
+        "run": {
+          "serviceId": "love-wrapped-payments",
+          "region": "southamerica-east1"
+        }
+      },
+      {
+        "source": "/resolver-acesso",
+        "run": {
+          "serviceId": "love-wrapped-payments",
+          "region": "southamerica-east1"
+        }
+      },
+      {
+        "source": "/status-pagamento",
+        "run": {
+          "serviceId": "love-wrapped-payments",
+          "region": "southamerica-east1"
+        }
+      },
+      {
+        "source": "/webhooks/**",
+        "run": {
+          "serviceId": "love-wrapped-payments",
+          "region": "southamerica-east1"
+        }
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

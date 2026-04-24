@@ -1,0 +1,17 @@
+{
+  "name": "Love Wrapped",
+  "short_name": "Love Wrapped",
+  "description": "Transforme sua conversa do WhatsApp em um resumo do casal com slides animados e estatisticas romanticas.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090F",
+  "theme_color": "#09090F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

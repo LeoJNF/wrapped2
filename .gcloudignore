@@ -1,0 +1,14 @@
+.gcloudignore
+.git
+.gitignore
+.firebase
+.github
+__pycache__/
+public/
+iphone/
+firebase-debug.log
+landing.html
+public/**
+iphone/**
+__pycache__/**
+*.pyc

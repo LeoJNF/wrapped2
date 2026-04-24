@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Love Wrapped">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090F"/>
+      <stop offset="100%" stop-color="#151521"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FF4F7B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FF4F7B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="650" cy="250" r="260" fill="url(#glow)"/>
+  <circle cx="960" cy="140" r="120" fill="#FFD166" opacity="0.14"/>
+  <circle cx="230" cy="520" r="150" fill="#FF8FAB" opacity="0.12"/>
+  <rect x="88" y="86" width="1024" height="458" rx="40" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+  <text x="120" y="188" fill="#FF8FAB" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="8">LOVE WRAPPED</text>
+  <text x="120" y="292" fill="#F7F7FB" font-family="Georgia, serif" font-size="72" font-weight="700">Transforme seu chat</text>
+  <text x="120" y="372" fill="#F7F7FB" font-family="Georgia, serif" font-size="72" font-weight="700">em um resumo do casal</text>
+  <text x="120" y="446" fill="#D8D8E8" font-family="Arial, sans-serif" font-size="30">Slides animados com primeira mensagem, dia mais intenso, emoji favorito</text>
+  <text x="120" y="488" fill="#D8D8E8" font-family="Arial, sans-serif" font-size="30">e estatísticas do relacionamento em um só lugar.</text>
+  <rect x="120" y="520" width="276" height="56" rx="28" fill="#FF4F7B"/>
+  <text x="160" y="556" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="700">love-wrapped.web.app</text>
+</svg>

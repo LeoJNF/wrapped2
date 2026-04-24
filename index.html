@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Wrapped | Transforme seu chat do WhatsApp em um resumo do casal</title>
+<meta name="description" content="Transforme sua conversa do WhatsApp em slides animados com estatísticas do casal, primeira mensagem, dia mais intenso, emoji favorito e resumo pronto para compartilhar.">
+<meta name="robots" content="index,follow">
+<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#09090F">
+<meta name="application-name" content="Love Wrapped">
+<meta name="author" content="Love Wrapped">
+<link rel="canonical" href="https://love-wrapped.web.app/">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Love Wrapped">
+<meta property="og:title" content="Love Wrapped | Transforme seu chat do WhatsApp em um resumo do casal">
+<meta property="og:description" content="Crie um resumo do casal com primeira mensagem, total de mensagens, dia mais intenso, risadas, saudade e slides prontos para compartilhar.">
+<meta property="og:url" content="https://love-wrapped.web.app/">
+<meta property="og:image" content="https://love-wrapped.web.app/og-love-wrapped.svg">
+<meta property="og:image:alt" content="Love Wrapped mostrando um resumo romântico do casal em formato de slides.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Love Wrapped | Transforme seu chat do WhatsApp em um resumo do casal">
+<meta name="twitter:description" content="Veja como o Love Wrapped transforma a conversa do casal em slides animados e compartilháveis.">
+<meta name="twitter:image" content="https://love-wrapped.web.app/og-love-wrapped.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://love-wrapped.web.app/#organization",
+      "name": "Love Wrapped",
+      "url": "https://love-wrapped.web.app/",
+      "logo": "https://love-wrapped.web.app/favicon.svg",
+      "description": "Love Wrapped transforma conversas do WhatsApp em slides animados com estatísticas e momentos marcantes do casal."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://love-wrapped.web.app/#website",
+      "url": "https://love-wrapped.web.app/",
+      "name": "Love Wrapped",
+      "publisher": {
+        "@id": "https://love-wrapped.web.app/#organization"
+      },
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://love-wrapped.web.app/#webpage",
+      "url": "https://love-wrapped.web.app/",
+      "name": "Love Wrapped | Transforme seu chat do WhatsApp em um resumo do casal",
+      "description": "Transforme sua conversa do WhatsApp em slides animados com estatísticas do casal, primeira mensagem, dia mais intenso, emoji favorito e resumo pronto para compartilhar.",
+      "isPartOf": {
+        "@id": "https://love-wrapped.web.app/#website"
+      },
+      "about": {
+        "@id": "https://love-wrapped.web.app/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://love-wrapped.web.app/og-love-wrapped.svg"
+      },
+      "inLanguage": "pt-BR"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rose: #FF4F7B;
+  --rose-light: #FF8FAB;
+  --rose-glow: rgba(255,79,123,0.18);
+  --gold: #FFD166;
+  --bg: #09090F;
+  --surface: #111119;
+  --surface2: #181824;
+  --border: rgba(255,255,255,0.07);
+  --text: #F0F0F8;
+  --muted: rgba(240,240,248,0.5);
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', sans-serif;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* ── NOISE OVERLAY ── */
+body::before {
+  content:'';
+  position:fixed; inset:0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events:none; z-index:0; opacity:.6;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px 60px;
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,79,123,0.22) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -55%);
+  pointer-events: none;
+  animation: breathe 5s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,100% { transform: translate(-50%,-55%) scale(1); opacity:1; }
+  50%      { transform: translate(-50%,-55%) scale(1.08); opacity:.75; }
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,79,123,0.4);
+  background: rgba(255,79,123,0.08);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rose-light);
+  margin-bottom: 28px;
+  opacity: 0;
+  animation: fadeUp 0.7s 0.1s ease forwards;
+}
+
+.hero-badge::before { content:'✦'; font-size:0.6em; }
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 8vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  margin-bottom: 22px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.25s ease forwards;
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--rose);
+}
+
+.hero-sub {
+  max-width: 520px;
+  font-size: 1.1rem;
+  color: var(--muted);
+  font-weight: 300;
+  line-height: 1.65;
+  margin-bottom: 40px;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.4s ease forwards;
+}
+
+.hero-ready {
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(240,240,248,0.75);
+  margin-bottom: 24px;
+  letter-spacing: 0.01em;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.5s ease forwards;
+}
+
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 34px;
+  background: var(--rose);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 0 40px rgba(255,79,123,0.4), 0 4px 16px rgba(0,0,0,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+  opacity: 0;
+  animation: fadeUp 0.8s 0.65s ease forwards;
+}
+
+.hero-cta:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 60px rgba(255,79,123,0.55), 0 8px 24px rgba(0,0,0,0.5);
+}
+
+.demo-upload-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  background: var(--rose);
+  color: #fff;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  font-family: var(--font-body);
+}
+
+/* ── SECTION SCAFFOLD ── */
+section {
+  position: relative;
+  z-index: 1;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose);
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.section-sub {
+  color: var(--muted);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.6;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+/* ── COMO FUNCIONA ── */
+#como-funciona {
+  padding: 100px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 64px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.step-card {
+  background: var(--surface);
+  padding: 40px 32px;
+  text-align: left;
+  position: relative;
+  transition: background 0.3s;
+}
+
+.step-card:hover { background: var(--surface2); }
+
+.step-card + .step-card { border-left: 1px solid var(--border); }
+
+.step-number {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  line-height: 1;
+  color: rgba(255,79,123,0.15);
+  margin-bottom: 20px;
+  display: block;
+  transition: color 0.3s;
+}
+
+.step-card:hover .step-number { color: rgba(255,79,123,0.35); }
+
+.step-icon {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.step-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.step-desc {
+  font-size: 0.93rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.step-tag {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  background: rgba(255,79,123,0.1);
+  border: 1px solid rgba(255,79,123,0.2);
+  color: var(--rose-light);
+}
+
+/* ── DIVIDER ── */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,79,123,0.3), transparent);
+  margin: 0;
+}
+
+/* ── DEMO ── */
+#demo {
+  padding: 100px 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.demo-wrapper {
+  margin-top: 60px;
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+/* — Demo Tabs — */
+.demo-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.demo-tab {
+  flex: 1;
+  padding: 18px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  text-transform: uppercase;
+  transition: color 0.2s, border-bottom 0.2s;
+  border-bottom: 2px solid transparent;
+  font-family: var(--font-body);
+}
+
+.demo-tab.active {
+  color: var(--rose);
+  border-bottom: 2px solid var(--rose);
+}
+
+/* — Demo Panels — */
+.demo-panel { display: none; }
+.demo-panel.active { display: block; }
+
+/* Panel: Upload */
+.demo-upload {
+  padding: 48px 40px;
+}
+
+.demo-upload-area {
+  border: 2px dashed rgba(255,79,123,0.25);
+  border-radius: 20px;
+  padding: 48px 24px;
+  cursor: pointer;
+  transition: border-color 0.3s, background 0.3s;
+  background: rgba(255,79,123,0.02);
+  position: relative;
+}
+
+.demo-upload-area:hover,
+.demo-upload-area.drag {
+  border-color: rgba(255,79,123,0.6);
+  background: rgba(255,79,123,0.05);
+}
+
+.demo-upload-area input { display: none; }
+
+.upload-icon { font-size: 2.5rem; margin-bottom: 14px; }
+.upload-title { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 8px; }
+.upload-hint { font-size: 0.88rem; color: var(--muted); margin-bottom: 20px; }
+
+.upload-steps {
+  display: flex;
+  gap: 16px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.upload-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 18px;
+  text-align: left;
+  max-width: 200px;
+  flex: 1;
+}
+
+.upload-step-n {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--rose);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.upload-step-text { font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
+.upload-step-text strong { color: var(--text); display: block; margin-bottom: 2px; font-size: 0.88rem; }
+
+/* Fake processing bar */
+#processingBar {
+  display: none;
+  padding: 32px 40px;
+}
+
+.proc-title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+}
+
+.proc-sub {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.proc-track {
+  width: 100%;
+  height: 6px;
+  background: rgba(255,255,255,0.07);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.proc-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--rose), var(--rose-light));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.proc-status {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Panel: Slides preview */
+.demo-slides {
+  padding: 32px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.slide-preview {
+  width: 160px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.25s, box-shadow 0.25s;
+  flex-shrink: 0;
+}
+
+.slide-preview:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.slide-preview-inner {
+  aspect-ratio: 9/16;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 10px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.slide-lock {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(3px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 600;
+}
+
+.slide-lock-icon { font-size: 1.4rem; }
+
+.slide-num {
+  position: absolute;
+  top: 8px; left: 10px;
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.45);
+  font-weight: 600;
+}
+
+/* Individual slide colors */
+.sp-1 { background: linear-gradient(145deg, #1a0a14, #0d0818); }
+.sp-2 { background: linear-gradient(145deg, #0a1020, #121030); }
+.sp-3 { background: linear-gradient(145deg, #0d1520, #10203a); }
+.sp-paywall { background: #000; }
+.sp-4 { background: linear-gradient(145deg, #1a0816, #200d26); }
+.sp-5 { background: linear-gradient(145deg, #0d180a, #151f10); }
+.sp-6 { background: linear-gradient(145deg, #1a1208, #28180a); }
+.sp-7 { background: linear-gradient(145deg, #0a1018, #101828); }
+.sp-8 { background: linear-gradient(145deg, #180a18, #201028); }
+.sp-9 { background: linear-gradient(145deg, #1a0a0a, #280a10); }
+.sp-10 { background: #000; }
+.sp-11 { background: linear-gradient(145deg, #1e0814, #2a0818); }
+
+.slide-badge-mini {
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,143,171,0.9);
+  padding: 3px 8px;
+  border: 1px solid rgba(255,143,171,0.3);
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.slide-title-mini {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.slide-emoji-mini { font-size: 1.5rem; margin: 4px 0; }
+
+.slide-stat-mini {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--rose);
+  font-weight: 900;
+}
+
+.slide-text-mini {
+  font-size: 0.58rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.4;
+}
+
+.wm-mini {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.42rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.08);
+  letter-spacing: 0.05em;
+  transform: rotate(-25deg);
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* — Expandable slide viewer — */
+#slideModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.88);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+#slideModal.open { display: flex; }
+
+.slide-modal-inner {
+  background: var(--surface);
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  max-width: 380px;
+  width: 100%;
+  padding: 32px 28px;
+  position: relative;
+  text-align: center;
+}
+
+.slide-modal-close {
+  position: absolute;
+  top: 16px; right: 16px;
+  background: rgba(255,255,255,0.06);
+  border: none;
+  color: var(--muted);
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s;
+}
+
+.slide-modal-close:hover { background: rgba(255,79,123,0.2); }
+
+.slide-modal-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rose-light);
+  border: 1px solid rgba(255,79,123,0.3);
+  background: rgba(255,79,123,0.1);
+  margin-bottom: 20px;
+}
+
+.slide-modal-number {
+  font-family: var(--font-display);
+  font-size: 5rem;
+  color: var(--rose);
+  line-height: 1;
+  margin-bottom: 6px;
+  text-shadow: 0 0 40px rgba(255,79,123,0.4);
+}
+
+.slide-modal-label {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.slide-modal-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.slide-modal-text {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.slide-modal-lock {
+  border: 1px dashed rgba(255,215,102,0.3);
+  background: rgba(255,215,102,0.06);
+  border-radius: 14px;
+  padding: 18px;
+  font-size: 0.88rem;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+/* Panel: Stats */
+.demo-stats {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.stat-block {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 24px;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-block::after {
+  content: '';
+  position: absolute;
+  top: -30px; right: -30px;
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,79,123,0.1), transparent);
+}
+
+.stat-block-icon { font-size: 1.5rem; margin-bottom: 12px; }
+
+.stat-block-value {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  color: var(--rose);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.stat-block-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.stat-block-name {
+  font-size: 0.78rem;
+  color: rgba(255,79,123,0.7);
+  font-weight: 600;
+}
+
+.bar-chart {
+  margin-top: 12px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.bar-name { font-size: 0.78rem; width: 70px; flex-shrink: 0; color: var(--muted); }
+
+.bar-track {
+  flex: 1;
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--rose), var(--rose-light));
+  width: 0;
+  transition: width 1.2s cubic-bezier(0.16,1,0.3,1) 0.3s;
+}
+
+.bar-count { font-size: 0.78rem; color: var(--rose); font-weight: 600; width: 36px; text-align: right; }
+
+.word-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.word-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* Panel: Segurança */
+.demo-privacy {
+  padding: 48px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  text-align: left;
+}
+
+.privacy-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 24px;
+}
+
+.privacy-icon { font-size: 1.8rem; margin-bottom: 14px; }
+.privacy-title { font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; }
+.privacy-text { font-size: 0.87rem; color: var(--muted); line-height: 1.65; }
+
+.privacy-card.highlight {
+  border-color: rgba(255,79,123,0.3);
+  background: rgba(255,79,123,0.05);
+}
+
+.privacy-card.highlight .privacy-title { color: var(--rose); }
+
+/* ── FAQ ── */
+#faq {
+  padding: 100px 24px;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.faq-list { margin-top: 48px; text-align: left; }
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  color: var(--text);
+  text-align: left;
+  padding: 22px 0;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: var(--font-body);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: color 0.2s;
+}
+
+.faq-question:hover { color: var(--rose); }
+
+.faq-chevron {
+  flex-shrink: 0;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  transition: transform 0.3s, border-color 0.3s, background 0.3s;
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(45deg);
+  border-color: rgba(255,79,123,0.5);
+  background: rgba(255,79,123,0.1);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.16,1,0.3,1);
+}
+
+.faq-answer-inner {
+  padding: 0 0 22px;
+  font-size: 0.93rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-answer { max-height: 300px; }
+
+/* ── CTA FINAL ── */
+.cta-final {
+  position: relative;
+  padding: 120px 24px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.cta-final-glow {
+  position: absolute;
+  width: 600px; height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,79,123,0.16) 0%, transparent 70%);
+  top: 50%; left: 50%;
+  transform: translate(-50%,-50%);
+  pointer-events: none;
+}
+
+.cta-final-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  margin-bottom: 18px;
+  letter-spacing: -0.02em;
+}
+
+.cta-final-sub {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 480px;
+  margin: 0 auto 36px;
+  line-height: 1.6;
+}
+
+.cta-final-price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 28px;
+}
+
+.price-from { font-size: 0.85rem; color: var(--muted); text-decoration: line-through; }
+.price-now { font-family: var(--font-display); font-size: 2.2rem; color: var(--gold); }
+.price-label { font-size: 0.78rem; color: var(--muted); }
+
+/* ── UTILS ── */
+@keyframes fadeUp {
+  from { opacity:0; transform: translateY(20px); }
+  to   { opacity:1; transform: translateY(0); }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .steps-grid { grid-template-columns: 1fr; }
+  .step-card + .step-card { border-left: none; border-top: 1px solid var(--border); }
+  .demo-stats { grid-template-columns: 1fr; }
+  .demo-privacy { grid-template-columns: 1fr; }
+  .demo-tabs { overflow-x: auto; }
+  .demo-tab { white-space: nowrap; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-badge">Experiência oficial</div>
+  <h1 class="hero-title">Toda conversa<br>esconde uma <em>história</em></h1>
+  <p class="hero-sub">O Love Wrapped transforma o seu chat do WhatsApp em um especial animado — com as estatísticas secretas do casal.</p>
+  <p class="hero-ready">Pronto para descobrir a história de vocês?</p>
+  <a href="app.html" class="hero-cta">
+    Gerar Meu Love Wrapped
+  </a>
+</section>
+
+
+
+<!-- ═══════════════ COMO FUNCIONA ═══════════════ -->
+<div class="divider"></div>
+<section id="como-funciona">
+  <div class="fade-in">
+    <span class="section-label">✦ Como funciona</span>
+    <h2 class="section-title">Simples, rápido,<br>e 100% privado</h2>
+    <p class="section-sub">Sem cadastro, sem upload para servidores. Tudo acontece direto no seu navegador, em menos de 1 minuto.</p>
+  </div>
+
+  <div class="steps-grid fade-in">
+    <div class="step-card">
+      <span class="step-number">01</span>
+      <span class="step-icon"></span>
+      <div class="step-title">Exporte a conversa</div>
+      <p class="step-desc">No app, você encontra um tutorial separado para Android e outro para iPhone. Depois, no WhatsApp, basta abrir o chat, exportar a conversa sem mídia e salvar o arquivo <code>.txt</code>.</p>
+      <span class="step-tag">30 segundos</span>
+    </div>
+    <div class="step-card">
+      <span class="step-number">02</span>
+      <span class="step-icon"></span>
+      <div class="step-title">O Love Wrapped analisa</div>
+      <p class="step-desc">Nosso algoritmo lê o arquivo localmente no seu dispositivo — total de mensagens, quem fala mais, emojis, palavras favoritas, dia mais intenso e muito mais.</p>
+      <span class="step-tag">Processamento local</span>
+    </div>
+    <div class="step-card">
+      <span class="step-number">03</span>
+      <span class="step-icon"></span>
+      <div class="step-title">Assista e compartilhe</div>
+      <p class="step-desc">11 slides animados no estilo Instagram Stories são gerados na hora. Os 3 primeiros são gratuitos; os demais desbloqueiam por R$ 9,90 — com suporte a fotos do casal.</p>
+      <span class="step-tag">Pronto!</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ DEMO ═══════════════ -->
+<div class="divider"></div>
+<section id="demo">
+  <div class="fade-in">
+    <span class="section-label">✦ Demo interativa</span>
+    <h2 class="section-title">Veja como é a experiência</h2>
+    <p class="section-sub">Explore cada etapa e visualize os slides gerados pelo Love Wrapped.</p>
+  </div>
+
+  <div class="demo-wrapper fade-in">
+    <div class="demo-tabs">
+      <button class="demo-tab active" data-panel="upload">1. Envio</button>
+      <button class="demo-tab" data-panel="processing">2. Análise</button>
+      <button class="demo-tab" data-panel="slides">3. Slides</button>
+      <button class="demo-tab" data-panel="stats">4. Estatísticas</button>
+      <button class="demo-tab" data-panel="privacy">5. Segurança</button>
+    </div>
+
+    <!-- Panel 1: Upload -->
+    <div class="demo-panel active" id="panel-upload">
+      <div class="demo-upload">
+        <div class="demo-upload-area" id="demoUploadArea" onclick="startDemoProcessing()" role="button" tabindex="0" aria-label="Simular a análise de um arquivo do WhatsApp">
+          <div class="upload-icon">💕</div>
+          <div class="upload-title">Selecionar arquivo do WhatsApp</div>
+          <p class="upload-hint">Clique aqui para simular o envio e ver o Love Wrapped em ação. No app real, há tutorial guiado para Android e iPhone.</p>
+          <span class="demo-upload-button" aria-hidden="true">Simular análise</span>
+        </div>
+
+        <div class="upload-steps">
+          <div class="upload-step">
+            <div class="upload-step-n">1</div>
+            <div class="upload-step-text"><strong>Abra o WhatsApp</strong>Entre na conversa do casal</div>
+          </div>
+          <div class="upload-step">
+            <div class="upload-step-n">2</div>
+            <div class="upload-step-text"><strong>Android ou iPhone</strong>O app mostra o caminho certo para cada aparelho</div>
+          </div>
+          <div class="upload-step">
+            <div class="upload-step-n">3</div>
+            <div class="upload-step-text"><strong>Sem Mídia</strong>Escolha esta opção e salve o .txt</div>
+          </div>
+          <div class="upload-step">
+            <div class="upload-step-n">4</div>
+            <div class="upload-step-text"><strong>Faça upload</strong>Selecione o arquivo aqui no site</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Processing bar (hidden by default) -->
+      <div id="processingBar">
+        <div class="proc-title">Analisando a história de vocês... 💕</div>
+        <p class="proc-sub" id="procStatus" aria-live="polite">Lendo histórico...</p>
+        <div class="proc-track"><div class="proc-fill" id="procFill"></div></div>
+      </div>
+    </div>
+
+    <!-- Panel 2: Processing -->
+    <div class="demo-panel" id="panel-processing">
+      <div class="demo-upload">
+        <div style="text-align:center; padding: 20px 0 32px;">
+          <div style="font-size:2.5rem; margin-bottom:16px;"></div>
+          <div class="proc-title">O que o algoritmo processa</div>
+          <p class="proc-sub" style="max-width:460px; margin:0 auto 28px;">Cada linha do .txt é analisada localmente. Veja o que é extraído do histórico.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; text-align:left;">
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Data da 1ª mensagem</div>
+            <div class="privacy-text">Identificamos o primeiro contato e exibimos no slide "O Começo".</div>
+          </div>
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Total de mensagens</div>
+            <div class="privacy-text">Contagem de todas as trocas de mensagens ao longo do histórico.</div>
+          </div>
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Dia mais intenso</div>
+            <div class="privacy-text">O dia com mais mensagens trocadas em 24 horas.</div>
+          </div>
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Risadas e saudade</div>
+            <div class="privacy-text">Detectamos "kkk", "haha", "saudade", "sdds" e variações.</div>
+          </div>
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Contagem de "Te amo"</div>
+            <div class="privacy-text">Quantas vezes cada pessoa disse "te amo" ou "i love you".</div>
+          </div>
+          <div class="privacy-card">
+            <div class="privacy-icon"></div>
+            <div class="privacy-title">Emoji favorito</div>
+            <div class="privacy-text">O emoji mais usado em toda a conversa do casal.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 3: Slides -->
+    <div class="demo-panel" id="panel-slides">
+      <div class="demo-slides">
+
+        <!-- Slide 1: free -->
+        <div class="slide-preview" onclick="openSlideModal(1)">
+          <div class="slide-preview-inner sp-1">
+            <span class="slide-num">1</span>
+            <div class="wm-mini">LOVE WRAPPED</div>
+            <div class="slide-badge-mini">A Nossa História</div>
+            <div class="slide-title-mini">Ana<br>&<br>Lucas</div>
+            <div class="slide-text-mini" style="margin-top:8px;font-size:0.5rem;color:rgba(255,255,255,0.5);">Capítulo 1</div>
+          </div>
+        </div>
+
+        <!-- Slide 2: free -->
+        <div class="slide-preview" onclick="openSlideModal(2)">
+          <div class="slide-preview-inner sp-2">
+            <span class="slide-num">2</span>
+            <div class="wm-mini">LOVE WRAPPED</div>
+            <div class="slide-badge-mini">O Começo</div>
+            <div class="slide-title-mini" style="font-size:0.62rem;line-height:1.4;">Em <span style="color:var(--rose)">12/03/2022</span>, <span style="color:var(--rose)">Lucas</span> mandou a 1ª mensagem</div>
+            <div class="slide-text-mini" style="margin-top:10px;padding:6px;background:rgba(255,255,255,0.06);border-radius:8px;font-size:0.52rem;">"Oi! Tudo bem? vi que vc gosta de..."</div>
+          </div>
+        </div>
+
+        <!-- Slide 3: free -->
+        <div class="slide-preview" onclick="openSlideModal(3)">
+          <div class="slide-preview-inner sp-3">
+            <span class="slide-num">3</span>
+            <div class="wm-mini">LOVE WRAPPED</div>
+            <div class="slide-badge-mini">O Crescimento</div>
+            <div class="slide-stat-mini">14.320</div>
+            <div class="slide-text-mini">mensagens trocadas</div>
+          </div>
+        </div>
+
+        <!-- Paywall -->
+        
+
+        <!-- Slides 4–11: locked -->
+        <div class="slide-preview" onclick="openSlideModal(4)">
+          <div class="slide-preview-inner sp-4">
+            <span class="slide-num">4</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">A Emoção</div>
+            <div class="slide-stat-mini" style="color:var(--rose-light)">847</div>
+            <div class="slide-text-mini">vezes "saudade"</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(5)">
+          <div class="slide-preview-inner sp-5">
+            <span class="slide-num">5</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">A Alegria</div>
+            <div class="slide-stat-mini">2.140</div>
+            <div class="slide-text-mini">risadas</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(6)">
+          <div class="slide-preview-inner sp-6">
+            <span class="slide-num">6</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">O Pico</div>
+            <div class="slide-title-mini">14/02/2023</div>
+            <div class="slide-stat-mini">312</div>
+            <div class="slide-text-mini">msgs em 24h</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(7)">
+          <div class="slide-preview-inner sp-7">
+            <span class="slide-num">7</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">A Sintonia</div>
+            <div class="slide-title-mini" style="color:var(--rose)">Ana</div>
+            <div class="slide-text-mini">falou mais</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(8)">
+          <div class="slide-preview-inner sp-8">
+            <span class="slide-num">8</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">Marcas do Chat</div>
+            <div class="word-cloud" style="margin-top:0; justify-content:center;">
+              <span class="word-pill" style="font-size:0.52rem; padding:2px 7px;">#amor</span>
+              <span class="word-pill" style="font-size:0.52rem; padding:2px 7px;">#linda</span>
+              <span class="word-pill" style="font-size:0.52rem; padding:2px 7px;">#saudade</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(9)">
+          <div class="slide-preview-inner sp-9">
+            <span class="slide-num">9</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">O Símbolo</div>
+            <div class="slide-emoji-mini">😍</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(10)">
+          <div class="slide-preview-inner sp-10">
+            <span class="slide-num">10</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">O Sentimento</div>
+            <div class="slide-title-mini" style="font-style:italic;">No fim, sobrou uma certeza...</div>
+          </div>
+        </div>
+
+        <div class="slide-preview" onclick="openSlideModal(11)">
+          <div class="slide-preview-inner sp-11">
+            <span class="slide-num">11</span>
+            <div class="slide-lock"><div class="slide-lock-icon">🔒</div><div>Premium</div></div>
+            <div class="slide-badge-mini">O Infinito</div>
+            <div class="slide-stat-mini">💌 389</div>
+            <div class="slide-text-mini">"te amo"s trocados</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Panel 4: Stats -->
+    <div class="demo-panel" id="panel-stats">
+      <div class="demo-stats">
+        <div class="stat-block">
+          <div class="stat-block-icon"></div>
+          <div class="stat-block-value" id="anim-total">0</div>
+          <div class="stat-block-label">Mensagens no total</div>
+          <div class="stat-block-name">exemplo de conversa real</div>
+          <div class="bar-chart" style="margin-top:16px;">
+            <div class="bar-row">
+              <div class="bar-name">Ana</div>
+              <div class="bar-track"><div class="bar-fill" data-width="78" style="width:0%"></div></div>
+              <div class="bar-count">7.870</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-name">Lucas</div>
+              <div class="bar-track"><div class="bar-fill" data-width="52" style="width:0%"></div></div>
+              <div class="bar-count">6.450</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-block">
+          <div class="stat-block-icon"></div>
+          <div class="stat-block-value" id="anim-risadas">0</div>
+          <div class="stat-block-label">Risadas detectadas</div>
+          <div class="stat-block-name">kkk + haha + rsrs + 😂</div>
+        </div>
+
+        <div class="stat-block">
+          <div class="stat-block-icon"></div>
+          <div class="stat-block-value" id="anim-teamo">0</div>
+          <div class="stat-block-label">vezes "te amo" dito</div>
+          <div style="margin-top:16px;">
+            <div class="bar-row">
+              <div class="bar-name">Ana</div>
+              <div class="bar-track"><div class="bar-fill" data-width="65" style="width:0%"></div></div>
+              <div class="bar-count">213</div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-name">Lucas</div>
+              <div class="bar-track"><div class="bar-fill" data-width="54" style="width:0%"></div></div>
+              <div class="bar-count">176</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-block">
+          <div class="stat-block-icon"></div>
+          <div class="stat-block-label" style="margin-bottom:12px;">Palavras mais usadas</div>
+          <div class="word-cloud">
+            <span class="word-pill">#amor</span>
+            <span class="word-pill">#linda</span>
+            <span class="word-pill">#saudade</span>
+            <span class="word-pill">#depois</span>
+            <span class="word-pill">#junto</span>
+          </div>
+          <div style="margin-top:16px; font-size:0.82rem; color:var(--muted);">Emoji favorito: <span style="font-size:1.3rem; vertical-align:middle;">😍</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 5: Privacy -->
+    <div class="demo-panel" id="panel-privacy">
+      <div class="demo-privacy">
+        <div class="privacy-card highlight">
+          <div class="privacy-icon">🔒</div>
+          <div class="privacy-title">Arquivo 100% local</div>
+          <div class="privacy-text">O seu .txt do WhatsApp nunca sai do navegador. Todo o processamento é feito no seu dispositivo via JavaScript — zero upload para servidores.</div>
+        </div>
+        <div class="privacy-card highlight">
+          <div class="privacy-icon">💳</div>
+          <div class="privacy-title">Pagamento seguro via Pagar.me</div>
+          <div class="privacy-text">O desbloqueio premium usa o Pagar.me para processar o pagamento com segurança. Nós não armazenamos dados sensíveis completos em nenhum momento.</div>
+        </div>
+        <div class="privacy-card">
+          <div class="privacy-icon">🚫</div>
+          <div class="privacy-title">Sem cadastro</div>
+          <div class="privacy-text">Você não precisa criar conta, fornecer e-mail ou qualquer dado pessoal para usar o Love Wrapped.</div>
+        </div>
+        <div class="privacy-card">
+          <div class="privacy-icon">🗑️</div>
+          <div class="privacy-title">Dados temporários</div>
+          <div class="privacy-text">Os dados processados ficam apenas na memória da aba do navegador. Ao fechar, tudo some — não há cookie, localStorage de conversa ou rastreamento.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FAQ ═══════════════ -->
+<div class="divider"></div>
+<section id="faq">
+  <div class="fade-in">
+    <span class="section-label">✦ Dúvidas</span>
+    <h2 class="section-title">Perguntas frequentes</h2>
+  </div>
+
+  <div class="faq-list fade-in">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Funciona com qualquer conversa de WhatsApp?
+        <span class="faq-chevron">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Sim! Qualquer conversa individual exportada do WhatsApp no formato .txt funciona — seja Android ou iPhone. Conversas de grupo também funcionam, mas os resultados são mais interessantes em chats a dois.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Meu histórico de mensagens é enviado para algum servidor?
+        <span class="faq-chevron">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Não. Todo o processamento acontece localmente no seu navegador. O arquivo .txt nunca sai do seu dispositivo. Somente o processo de pagamento (R$ 9,90) envolve comunicação externa — e isso é feito de forma segura pelo Pagar.me.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Posso adicionar fotos dos dois?
+        <span class="faq-chevron">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Sim! Após o desbloqueio premium, você pode adicionar até 10 fotos que serão usadas como fundos dos slides, tornando a experiência ainda mais pessoal. As fotos também são processadas 100% localmente.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Posso baixar os slides para compartilhar?
+        <span class="faq-chevron">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Sim! Há um botão de download em cada slide que gera uma imagem de alta resolução (PNG) pronta para publicar no Instagram Stories ou enviar pelo WhatsApp. Dica: adicione a música favorita do casal depois de postar!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+<section class="cta-final">
+  <div class="cta-final-glow"></div>
+  <div class="fade-in">
+    <span class="section-label">✦ Comece agora</span>
+    <h2 class="cta-final-title">Veja a versão real com o seu próprio chat</h2>
+    <p class="cta-final-sub">A landing apresenta a experiência. O app principal é onde você sobe o arquivo, processa o histórico e gera o resumo do casal de verdade.</p>
+    <div class="cta-final-price" aria-label="Preço da versão premium">
+      <span class="price-from">de R$ 19,90</span>
+      <span class="price-now">R$ 9,90</span>
+      <span class="price-label">pagamento único</span>
+    </div>
+    <a href="app.html" class="hero-cta">Abrir o Love Wrapped</a>
+  </div>
+</section>
+
+<!-- ═══════════════ SLIDE MODAL ═══════════════ -->
+<div id="slideModal" role="dialog" aria-modal="true" aria-label="Prévia dos slides do Love Wrapped" aria-hidden="true">
+  <div class="slide-modal-inner">
+    <button class="slide-modal-close" onclick="closeSlideModal()" aria-label="Fechar prévia">✕</button>
+    <div id="slideModalContent"></div>
+  </div>
+</div>
+
+<script>
+/* ── TABS ── */
+const demoTabs = Array.from(document.querySelectorAll('.demo-tab'));
+const demoPanels = Array.from(document.querySelectorAll('.demo-panel'));
+const slideModal = document.getElementById('slideModal');
+const slideModalCloseButton = slideModal.querySelector('.slide-modal-close');
+const demoUploadArea = document.getElementById('demoUploadArea');
+let lastFocusedElement = null;
+let demoProcessingActive = false;
+
+function activatePanel(panelName) {
+  demoTabs.forEach(tab => {
+    const isActive = tab.dataset.panel === panelName;
+    tab.classList.toggle('active', isActive);
+    tab.setAttribute('aria-selected', String(isActive));
+    tab.setAttribute('tabindex', isActive ? '0' : '-1');
+  });
+
+  demoPanels.forEach(panel => {
+    const isActive = panel.id === 'panel-' + panelName;
+    panel.classList.toggle('active', isActive);
+    panel.hidden = !isActive;
+  });
+
+  if (panelName === 'stats') animateStats();
+}
+
+document.querySelector('.demo-tabs').setAttribute('role', 'tablist');
+demoTabs.forEach((tab, index) => {
+  tab.setAttribute('role', 'tab');
+  tab.setAttribute('aria-controls', 'panel-' + tab.dataset.panel);
+  tab.addEventListener('click', () => activatePanel(tab.dataset.panel));
+  tab.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+    event.preventDefault();
+    const direction = event.key === 'ArrowRight' ? 1 : -1;
+    const nextIndex = (index + direction + demoTabs.length) % demoTabs.length;
+    demoTabs[nextIndex].focus();
+    activatePanel(demoTabs[nextIndex].dataset.panel);
+  });
+});
+
+demoPanels.forEach(panel => {
+  panel.setAttribute('role', 'tabpanel');
+  panel.hidden = !panel.classList.contains('active');
+});
+
+activatePanel('upload');
+
+demoUploadArea.addEventListener('keydown', (event) => {
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    startDemoProcessing();
+  }
+});
+
+document.querySelectorAll('.slide-preview').forEach(preview => {
+  preview.setAttribute('role', 'button');
+  preview.setAttribute('tabindex', '0');
+  preview.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      preview.click();
+    }
+  });
+});
+
+document.querySelectorAll('.faq-item').forEach((item, index) => {
+  const button = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
+  const answerId = 'faq-answer-' + (index + 1);
+  answer.id = answerId;
+  answer.hidden = true;
+  button.setAttribute('aria-controls', answerId);
+  button.setAttribute('aria-expanded', 'false');
+});
+
+/* ── DEMO PROCESSING ── */
+function startDemoProcessing() {
+  if (demoProcessingActive) return;
+  demoProcessingActive = true;
+  const area = document.getElementById('demoUploadArea');
+  const bar  = document.getElementById('processingBar');
+  area.style.display = 'none';
+  bar.style.display  = 'block';
+
+  const steps = ['Lendo histórico...', 'Analisando mensagens...', 'Organizando a história...', 'Preparando o resumo do amor... 💕'];
+  const fill  = document.getElementById('procFill');
+  const status = document.getElementById('procStatus');
+  let i = 0;
+
+  const tick = setInterval(() => {
+    i++;
+    if (i < steps.length) {
+      status.textContent = steps[i];
+      fill.style.width = ((i / (steps.length - 1)) * 85) + '%';
+    } else {
+      clearInterval(tick);
+      fill.style.width = '100%';
+      setTimeout(() => {
+        // jump to slides tab
+        activatePanel('slides');
+        bar.style.display  = 'none';
+        area.style.display = 'block';
+        fill.style.width = '0%';
+        demoProcessingActive = false;
+      }, 800);
+    }
+  }, 900);
+}
+
+/* ── SLIDE MODAL ── */
+const slideInfo = {
+  1: {
+    badge: 'A Nossa História', free: true,
+    title: 'Ana & Lucas',
+    text: 'O slide de abertura apresenta o casal e marca o início da jornada animada. Um visual cinematográfico com as fotos de vocês ao fundo (versão premium).',
+  },
+  2: {
+    badge: 'O Começo', free: true,
+    title: 'A primeira mensagem',
+    text: 'Revelamos a data exata e o texto da primeira mensagem trocada — aquela que abriu tudo. O slide exibe a bolha no estilo chat do WhatsApp.',
+  },
+  3: {
+    badge: 'O Crescimento', free: true,
+    stat: '14.320', statLabel: 'mensagens trocadas',
+    text: 'O contador animado revela o volume total de mensagens — de um primeiro "oi" até hoje.',
+  },
+  paywall: {
+    badge: 'Desbloqueie', free: false,
+    title: 'A história está só começando...',
+    text: 'Você viu 3 de 11 slides. Desbloqueie os 8 restantes por R$ 9,90 e descubra o dia mais intenso, o placar de "te amos", o emoji do casal e muito mais.',
+  },
+  4:  { badge: 'A Emoção',  free: false, stat: '847',   statLabel: 'vezes "saudade" ou "miss you"', text: 'A palavra mais carregada de sentimento do chat — quantas vezes cada um sentiu falta do outro.' },
+  5:  { badge: 'A Alegria', free: false, stat: '2.140', statLabel: 'risadas detectadas', text: 'Cada "kkk", "haha" e 😂 contado. A leveza do relacionamento em números.' },
+  6:  { badge: 'O Pico',    free: false, stat: '312',   statLabel: 'mensagens em 24h no dia mais intenso', text: 'Aquele dia em que parecia impossível parar de conversar — revelado com data e contagem.' },
+  7:  { badge: 'A Sintonia',free: false, title: 'Quem fala mais', text: 'Um gráfico de barras animado mostra o placar de mensagens enviadas por cada pessoa.' },
+  8:  { badge: 'Marcas do Chat', free: false, title: 'Top 5 palavras', text: 'As palavras exclusivas do vocabulário do casal — excluindo stopwords comuns.' },
+  9:  { badge: 'O Símbolo', free: false, emoji: '😍',  text: 'O emoji mais usado em toda a conversa — o símbolo visual do relacionamento de vocês.' },
+  10: { badge: 'O Sentimento', free: false, title: '"No fim, sobrou uma certeza..."', text: 'Um slide de transição poética que prepara para o gran finale emocional.' },
+  11: { badge: 'O Infinito', free: false, stat: '389',  statLabel: '"te amo"s trocados no total', text: 'O card final — com o placar completo e pronto para baixar e compartilhar no Instagram Stories.' },
+};
+
+function openSlideModal(id) {
+  const info = slideInfo[id];
+  if (!info) return;
+  const content = document.getElementById('slideModalContent');
+  lastFocusedElement = document.activeElement;
+
+  let html = `<div class="slide-modal-badge">${info.badge}</div>`;
+  if (info.stat) {
+    html += `<div class="slide-modal-number">${info.stat}</div><div class="slide-modal-label">${info.statLabel}</div>`;
+  } else if (info.emoji) {
+    html += `<div style="font-size:4rem; margin:16px 0;">${info.emoji}</div>`;
+  } else if (info.title) {
+    html += `<div class="slide-modal-title">${info.title}</div>`;
+  }
+  html += `<p class="slide-modal-text">${info.text}</p>`;
+
+  if (!info.free) {
+    html += `<div class="slide-modal-lock">🔒 Este slide faz parte da versão premium — disponível por <strong style="color:var(--gold)">R$ 9,90</strong> para acesso a todos os 11 slides.</div>`;
+  } else {
+    html += `<div style="margin-top:8px; font-size:0.82rem; color:rgba(255,79,123,0.8); font-weight:600;">✅ Slide gratuito — incluído na versão free</div>`;
+  }
+
+  content.innerHTML = html;
+  slideModal.classList.add('open');
+  slideModal.setAttribute('aria-hidden', 'false');
+  slideModalCloseButton.focus();
+}
+
+function closeSlideModal() {
+  slideModal.classList.remove('open');
+  slideModal.setAttribute('aria-hidden', 'true');
+  if (lastFocusedElement) lastFocusedElement.focus();
+}
+
+slideModal.addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) closeSlideModal();
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && slideModal.classList.contains('open')) {
+    closeSlideModal();
+  }
+});
+
+/* ── STATS ANIMATION ── */
+let statsAnimated = false;
+function animateStats() {
+  if (statsAnimated) return;
+  statsAnimated = true;
+
+  animateCount('anim-total', 14320, 1600);
+  animateCount('anim-risadas', 2140, 1400);
+  animateCount('anim-teamo', 389, 1200);
+
+  document.querySelectorAll('.bar-fill').forEach(bar => {
+    const w = bar.dataset.width;
+    setTimeout(() => { bar.style.width = w + '%'; }, 200);
+  });
+}
+
+function animateCount(id, target, duration) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const start = Date.now();
+  const tick = () => {
+    const progress = Math.min((Date.now() - start) / duration, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.round(ease * target).toLocaleString('pt-BR');
+    if (progress < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+/* ── FAQ ── */
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => {
+    i.classList.remove('open');
+    const question = i.querySelector('.faq-question');
+    const answer = i.querySelector('.faq-answer');
+    question.setAttribute('aria-expanded', 'false');
+    answer.hidden = true;
+  });
+  if (!isOpen) {
+    item.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+    item.querySelector('.faq-answer').hidden = false;
+  }
+}
+
+/* ── SCROLL FADE-IN ── */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 120);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
